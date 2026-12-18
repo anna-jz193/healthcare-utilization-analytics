@@ -4,6 +4,10 @@ This project tracks monthly encounter volume and average claim cost using synthe
 
 ## Results
 
+[View the Power BI report (PDF)](report/healthcare-powerbi-report.pdf)
+
+The report covers December 2025 through November 2026 using synthetic Synthea data.
+
 The small Synthea extract contains **112 patients and 7,548 encounters**. The report covers **December 2025 through November 2026**, a subset of **376 encounters**. In that period, August 2026 had the most encounters (42), and October 2026 had the highest average claim cost ($4,612.27). The figures describe this synthetic sample.
 
 | Reporting period | Encounters | Total simulated claim cost | Average claim cost per encounter |

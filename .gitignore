@@ -18,3 +18,4 @@ synthea_sample_data_csv_latest/
 *.docx
 *.xlsx
 *.pdf
+!report/healthcare-powerbi-report.pdf
